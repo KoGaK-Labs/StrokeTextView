@@ -67,7 +67,7 @@ That's it! The StrokeTextView is now ready to be used in your XML layouts or Kot
 | **`strokeDy`** | `Float` | `0f` | **Range:** `-200.0` to `200.0`. The vertical offset of the stroke. Positive values move the stroke downwards, negative upwards. |
 
 ---
-# API Reference v1.0
+# API Reference v1.0.1
 The [`StrokeTextView`](https://stroketextview.labs.kogak.net/) exposes a clean and intuitive API. All property setters are optimized to automatically recalculate the view's bounding box (adding padding extra) and trigger hardware-accelerated redraws (`invalidate()`) only when necessary.
 
 ## 🌑 Custom Shadow Properties
