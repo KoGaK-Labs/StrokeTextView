@@ -94,6 +94,7 @@ The [`StrokeTextView`](https://stroketextview.labs.kogak.net/) exposes a clean a
 
 | Property | Type | Default | Description |
 | :--- | :---: | :---: | :--- |
+| **`renderMode`** | `Int` | `performance` | Control how to render the custom shadow layer (`performance`, `quality`). |
 | **`gravity`** | `Int` | `Gravity.TOP \| Gravity.START` | Controls the alignment of the text **inside** the View's own bounds (e.g., `Gravity.CENTER`, `Gravity.END`). |
 | **`layoutGravity`** | `Int` | `Gravity.NO_GRAVITY` | Controls the alignment of the entire View in relation to its **Parent View** (e.g., centering the component inside a `FrameLayout`). |
 | **`allowUnsafePropsValues`** | `Boolean` | `false` | The "Escape Hatch". When set to `true`, it disables the internal safety clamps (such as the `50f` limit on `strokeWidth`). <br><br>**Use with caution:** *Unleashing extreme stroke widths on fonts with small internal counters may produce visual overlapping artifacts due to native Canvas Path constraints.* |
