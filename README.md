@@ -152,15 +152,17 @@ addView(dynamicStrokeText)
 `-keep class net.kogak.labs.** { *; }`
 
 
-# 📄 License & Usage
+## 📄 License & Usage
 
-**StrokeTextView** is a commercial, proprietary UI component developed by **KoGaK Labs™**. 
+**StrokeTextView** is a proprietary, closed-source UI component developed by **KoGaK Labs™**, distributed as **freeware**.
 
-⚠️ **Note:** This public repository serves solely as the official documentation hub and issue tracker. The actual source code and the `.aar` library are **not** open-source.
+> ⚠️ **Note:** This public repository serves as the official documentation hub, issue tracker, and release distribution channel. The actual source code is **not open-source**.
 
-To use this component in your personal or commercial Android projects (and monetize them), you must purchase a Single-Seat License.
+You are **free to use** the compiled `.aar` library in both personal and commercial Android projects (including monetized apps) at no cost.
 
-🛒 **[Visit KoGaK Labs Store](https://kogaklabs.gumroad.com/)**
-(Product will be available for purchase soon. Follow our profile to be notified.)
+📦 **[Download Latest Release (.aar)](#)** *(Substitua pelo link da aba Releases do GitHub)*
 
-*Upon purchase, your download will include the `.aar` file and the full `LICENSE.txt` agreement granting you the rights to use it without restrictions in your compiled applications.*
+### Terms of Use:
+* **Allowed:** Integrate the `.aar` into unlimited personal, academic, or commercial applications.
+* **Prohibited:** Decompiling, reverse-engineering, modifying the binary, or redistributing the `.aar` file as your own standalone product.
+* **Warranty:** The software is provided "as is", without warranty of any kind.
