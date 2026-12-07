@@ -161,7 +161,7 @@ addView(dynamicStrokeText)
 
 You are **free to use** the compiled `.aar` library in both personal and commercial Android projects (including monetized apps) at no cost.
 
-📦 **[Download Latest Release (.aar)](#)** *(Substitua pelo link da aba Releases do GitHub)*
+📦 **[Download Latest Release (.aar)](https://github.com/KoGaK-Labs/StrokeTextView/releases/)** *(Substitua pelo link da aba Releases do GitHub)*
 
 ### Terms of Use:
 * **Allowed:** Integrate the `.aar` into unlimited personal, academic, or commercial applications.
