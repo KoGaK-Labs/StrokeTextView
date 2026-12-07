@@ -3,7 +3,7 @@
 A high-performance, zero-allocation stroke effect for native Android TextViews.
 <div style="display:flex; justify-content:center;"> 
    <span><img src="https://img.shields.io/badge/Library%20Size-~7KB-brightgreen"/></span> 
-   <span><img src="https://img.shields.io/badge/License-Commercial-blue"/></span>
+   <span><img src="https://img.shields.io/badge/License-Freeware-blue"/></span>
    <span><img src="https://shields.io/badge/API-21%2B-brightgreen"/></span>
 </div>
 
