@@ -2,7 +2,7 @@
 # StrokeTextView🎨
 A high-performance, zero-allocation stroke effect for native Android TextViews.
 <div style="display:flex; justify-content:center;"> 
-   <span><img src="https://img.shields.io/badge/Library%20Size-7KB-brightgreen"/></span> 
+   <span><img src="https://img.shields.io/badge/Library%20Size-7.15KB-brightgreen"/></span> 
    <span><img src="https://img.shields.io/badge/License-Commercial-blue"/></span>
 </div>
 
