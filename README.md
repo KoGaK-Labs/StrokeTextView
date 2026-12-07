@@ -148,11 +148,6 @@ val dynamicStrokeText = StrokeTextView(context).apply {
 addView(dynamicStrokeText)
 ```
 
-# KoGaK Labs - StrokeTextView Proguard Rules
-### Prevents R8 from stripping or obfuscating the component classes
-`-keep class net.kogak.labs.** { *; }`
-
-
 ## 📄 License & Usage
 
 **StrokeTextView** is a proprietary, closed-source UI component developed by **KoGaK Labs™**, distributed as **freeware**.
