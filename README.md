@@ -45,7 +45,7 @@ dependencies {
     // KoGaK Labs - StrokeTextView Component
 
     // Option A: Direct file reference
-    implementation(files("libs/StrokeTextView-v1.0.0.aar"))
+    implementation(files("libs/StrokeTextView-v1.0.1.aar"))
     
     // Option B: Wildcard (Includes all .aar files)
     // implementation(fileTree("libs") { include("*.aar") })
